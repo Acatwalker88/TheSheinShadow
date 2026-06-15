@@ -1,0 +1,9 @@
+Sabio, C. J. (2024). Cross-Border E-Commerce Revolution: Analyzing Shein’s supply chain advantage. 5th Asia Pacific Conference on Industrial Engineering and Operations Management. https://doi.org/10.46254/ap05.20240055
+
+Jin, H., & Li, Y. (2025). Research on the Innovation Path of SHEIN’s supply chain Business model Empowered by Digital Technology: Based on the Perspective of Enterprise Digital Transformation. In Frontiers in artificial intelligence and applications. https://doi.org/10.3233/faia250706
+
+Tang, W. (2025). Analysis of the construction logic of big data-driven Digital Business Ecosystem and SHEIN Model. Global Media and Social Sciences Research Journal, 6(02), 415–423. https://doi.org/10.71465/gmssrj116
+
+Tjärnhage, A., Söderström, U., Norberg, O., Andersson, M., & Mejtoft, T. (2023). The impact of scrollytelling on the reading experience of Long-Form journalism. Proceedings of the European Conference on Cognitive Ergonomics 2023, 1–9. https://doi.org/10.1145/3605655.3605683
+
+Mörth, E., Bruckner, S., & Smit, N. N. (2022). ScrollyViS: Interactive Visual Authoring of guided Dynamic Narratives for Scientific scrollytelling. IEEE Transactions on Visualization and Computer Graphics, 29(12), 5165–5177. https://doi.org/10.1109/tvcg.2022.3205769
