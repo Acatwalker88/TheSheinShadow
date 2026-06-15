@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Shein Shadow | Interactive Media Presentation</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="progress"><span></span></div>
+  <nav class="rail" aria-label="Story sections">
+    <a href="#start">Start</a><a href="#code">Code</a><a href="#haul">Haul</a><a href="#route">Route</a><a href="#cost">Cost</a><a href="#evidence">Evidence</a><a href="#verdict">Verdict</a>
+  </nav>
+
+  <header id="start" class="hero section chapter" data-nav="start">
+    <img src="assets/hero-01-clothing-waterfall.png" class="bg" alt="A digital waterfall of clothing items and data streams" />
+    <div class="scrim left"></div>
+    <article class="editorial hero-copy reveal">
+      <p class="kicker">Interactive Media Presentation</p>
+      <h1>The Shein Shadow</h1>
+      <p class="dek">A digital forensic investigation into how ultra-fast fashion turns attention, algorithms, logistics, and low prices into a global consumption machine.</p>
+      <p>Every product tile looks simple: a photo, a price, a discount, and a button. Behind that simplicity sits a complex system of trend detection, small-batch testing, supplier coordination, influencer promotion, and global delivery. This project follows that system from the first click to the afterlife of a garment.</p>
+      <a class="cta" href="#code">Begin investigation</a>
+    </article>
+  </header>
+
+  <section class="orientation section" data-nav="start">
+    <div class="wrap two">
+      <article class="long-copy reveal">
+        <p class="kicker">Story Roadmap</p>
+        <h2>Follow the garment, not the advertisement.</h2>
+        <p>This interactive story is structured like an investigation. It begins with the recommendation systems that detect demand, moves through influencer-driven desire, follows the supply chain route, then asks what the product page does not show: environmental waste, carbon impact, and evidence transparency.</p>
+        <p>The goal is not to accuse through fictional “leaks.” The visual assets are prototype illustrations. The analysis is grounded in academic research on Shein’s data-driven supply chain model and in scholarship on interactive scrollytelling as a method for guided digital narratives.</p>
+      </article>
+      <div class="roadmap reveal">
+        <div><span>01</span><b>The Code</b><em>Attention becomes data.</em></div>
+        <div><span>02</span><b>The Haul</b><em>Influence turns trends into demand.</em></div>
+        <div><span>03</span><b>The Route</b><em>Digital demand becomes physical movement.</em></div>
+        <div><span>04</span><b>The Cost</b><em>The product page hides the afterlife.</em></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="divider" id="code" data-nav="code"><span>Chapter 01</span><h2>The Code</h2></section>
+
+  <section class="media-text section" data-nav="code">
+    <div class="media sticky"><img src="assets/algorithm-01-smartphone-ecosystem.png" alt="A smartphone surrounded by data signals and recommendation engine panels" /></div>
+    <article class="long-copy reveal">
+      <p class="kicker">Algorithmic Retail</p>
+      <h2>Every click becomes a signal.</h2>
+      <p>Ultra-fast fashion depends on speed, but speed begins before the factory. It begins when users browse, pause, search, like, save, and add products to cart. Each action can become a market signal. In Shein’s case, researchers describe a model shaped by digital transformation, real-time demand sensing, and supply-chain responsiveness.</p>
+      <p>Jin and Li (2025) argue that digital technology empowers Shein’s supply-chain business model by connecting data, production decisions, and market response. Sabio (2024) similarly frames Shein’s cross-border advantage around operational coordination, supplier networks, and rapid fulfillment. In plain terms, the interface is not only a storefront. It is also a sensor.</p>
+      <p>This chapter shows how consumer attention can be translated into prediction. The more people interact, the more the system learns which styles might be worth testing, scaling, or removing.</p>
+    </article>
+  </section>
+
+  <section class="stepper section" data-nav="code" id="algorithm-loop">
+    <div class="wrap two">
+      <article class="long-copy reveal">
+        <p class="kicker">Interactive Loop</p>
+        <h2>From scroll to new style.</h2>
+        <p>The loop below breaks the process into six steps. It is simplified for classroom presentation, but it reflects the logic described across Shein supply-chain research: observe demand, test quickly, learn from feedback, and expand what sells.</p>
+        <p>Use the buttons to move through the sequence. The visualization updates as the story moves from consumer behaviour to production decision.</p>
+        <div class="step-buttons" role="group" aria-label="Algorithm steps">
+          <button class="active" data-step="0">Scroll</button><button data-step="1">Like</button><button data-step="2">Watch</button><button data-step="3">Purchase</button><button data-step="4">Recommend</button><button data-step="5">Produce</button>
+        </div>
+      </article>
+      <div class="native-loop reveal">
+        <svg viewBox="0 0 900 500" role="img" aria-label="Algorithm feedback loop diagram">
+          <defs><filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+          <path class="loop-line" d="M120,250 C210,70 690,70 780,250 C690,430 210,430 120,250"/>
+          <g class="node active" transform="translate(120 250)"><circle r="48"/><text>Scroll</text></g>
+          <g class="node" transform="translate(270 120)"><circle r="48"/><text>Like</text></g>
+          <g class="node" transform="translate(450 90)"><circle r="48"/><text>Watch</text></g>
+          <g class="node" transform="translate(630 120)"><circle r="48"/><text>Buy</text></g>
+          <g class="node" transform="translate(780 250)"><circle r="48"/><text>Recommend</text></g>
+          <g class="node" transform="translate(450 410)"><circle r="54"/><text>New style</text></g>
+        </svg>
+        <div class="step-caption">Browsing creates the first behavioural signal.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="divider" id="haul" data-nav="haul"><span>Chapter 02</span><h2>The Haul</h2></section>
+
+  <section class="media-text reverse section" data-nav="haul">
+    <div class="media sticky"><img src="assets/influencer-01-social-feed-wall.png" alt="A wall of short-form influencer fashion posts" /></div>
+    <article class="long-copy reveal">
+      <p class="kicker">Influencer Culture</p>
+      <h2>Desire becomes visible, measurable, and repeatable.</h2>
+      <p>Fast fashion is not driven by supply chains alone. It also depends on cultural circulation. Influencers translate products into lifestyle narratives: date night, gym street, airport outfit, back-to-school haul. These micro-stories make clothing feel less like inventory and more like identity.</p>
+      <p>In this project, the influencer wall is an illustrative prototype, not a record of real creators. It shows how promotion, engagement metrics, and recommendation feeds can compress the distance between seeing and buying. Tang (2025) describes Shein’s model as part of a big-data-driven digital business ecosystem, where consumer behaviour, platform visibility, and business operations reinforce one another.</p>
+      <p>The “haul” is therefore more than a shopping format. It is a storytelling engine: each post becomes a proof point that the product is current, affordable, and socially validated.</p>
+    </article>
+  </section>
+
+  <section class="gallery-section section" data-nav="haul">
+    <div class="wrap">
+      <article class="long-copy narrow reveal">
+        <p class="kicker">Horizontal Gallery</p>
+        <h2>The feed does not end by accident.</h2>
+        <p>Swipe or use the controls to move across the gallery. The layout intentionally avoids hiding images off-screen without control. Each panel represents a different layer of the demand machine: social feed, creator analytics, recommendation interface.</p>
+      </article>
+      <div class="gallery-controls"><button id="prevGallery">←</button><button id="nextGallery">→</button></div>
+      <div class="haul-gallery" id="haulGallery">
+        <img src="assets/influencer-01-social-feed-wall.png" alt="Social feed wall" />
+        <img src="assets/influencer-02-creator-network.png" alt="Creator network dashboard" />
+        <img src="assets/influencer-03-infinite-haul.png" alt="Influencer intelligence dashboard" />
+      </div>
+    </div>
+  </section>
+
+  <section class="divider" id="route" data-nav="route"><span>Chapter 03</span><h2>The Route</h2></section>
+
+  <section class="route section" data-nav="route">
+    <div class="wrap two route-grid">
+      <article class="long-copy reveal">
+        <p class="kicker">From Click to Doorstep</p>
+        <h2>A digital decision becomes a physical journey.</h2>
+        <p>When a product is scaled, the system shifts from prediction to execution. Design decisions become samples. Samples become small batches. Successful batches move through export hubs, freight networks, customs, and last-mile delivery.</p>
+        <p>Sabio (2024) emphasizes Shein’s cross-border e-commerce advantage through supply-chain coordination. Jin and Li (2025) describe digital transformation as a key driver of its model. This interactive route translates those ideas into movement.</p>
+        <div class="route-steps" role="group" aria-label="Route stages">
+          <button class="active" data-route="0">1. Production</button><button data-route="1">2. Export hub</button><button data-route="2">3. Freight</button><button data-route="3">4. Delivery</button>
+        </div>
+      </article>
+      <div class="route-stage reveal">
+        <img src="assets/supply-01-global-network.png" alt="Global supply chain network" />
+        <svg class="route-svg" viewBox="0 0 900 520" aria-hidden="true">
+          <path class="route-path" d="M255,330 C360,230 440,380 535,285 C635,180 680,280 760,210" />
+          <circle class="route-point p0 active" cx="255" cy="330" r="10"/><circle class="route-point p1" cx="430" cy="330" r="10"/><circle class="route-point p2" cx="570" cy="285" r="10"/><circle class="route-point p3" cx="760" cy="210" r="10"/>
+        </svg>
+        <div class="route-caption">Stage 1: small-batch production responds to detected demand.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="deep section" data-nav="route">
+    <img src="assets/supply-04-execution-center.png" class="bg" alt="Supply chain execution center visual" />
+    <div class="scrim left"></div>
+    <article class="editorial reveal">
+      <p class="kicker">Execution Layer</p>
+      <h2>Speed is not one action. It is a chain of actions.</h2>
+      <p>The supply chain image looks technical because the system itself is technical. But the story is human: a design appears because people clicked, the factory adapts because data suggests demand, and logistics respond because the business model depends on quick turnaround.</p>
+      <p>This is why scrollytelling is useful. Tjärnhage et al. (2023) argue that scrollytelling changes the reading experience by guiding attention through long-form digital journalism. Mörth et al. (2022) similarly describe guided dynamic narratives as a way to connect explanation with visual change.</p>
+    </article>
+  </section>
+
+  <section class="divider" id="cost" data-nav="cost"><span>Chapter 04</span><h2>The Cost</h2></section>
+
+  <section class="media-text section" data-nav="cost">
+    <div class="media sticky"><img src="assets/environment-01-fashion-landfill.png" alt="A documentary-style image of discarded clothing in a landfill" /></div>
+    <article class="long-copy reveal">
+      <p class="kicker">Environmental Afterlife</p>
+      <h2>The product page does not show the afterlife.</h2>
+      <p>The shopping interface focuses on desire: price, fit, colour, discount, shipping, and return policy. It rarely shows what happens after a garment loses social value, falls out of trend, or is discarded. This is where the story changes visually from digital dashboards to documentary evidence.</p>
+      <p>The landfill scene is not presented as a literal Shein facility. It represents the broader environmental consequence of high-volume fashion systems. The central issue is scale. When production accelerates and prices fall, consumers are encouraged to treat garments as temporary objects.</p>
+      <p>The section asks users to slow down and look past the surface of the product page. What looks affordable at checkout may have costs distributed across materials, transport, waste, and labour conditions.</p>
+    </article>
+  </section>
+
+  <section class="carbon-native section" data-nav="cost">
+    <div class="wrap two">
+      <article class="long-copy reveal">
+        <p class="kicker">Carbon Route</p>
+        <h2>Every route leaves a footprint.</h2>
+        <p>The carbon map is used as a visual prompt, not as an exact lifecycle assessment. To avoid double-text and conflicting numbers, this section separates the image from the native counters. The counters below are clearly labelled as illustrative estimates for demonstration, not verified measurements of a specific product.</p>
+        <p>In the final presentation, this distinction matters. Academic storytelling should make uncertainty visible rather than hide it inside a confident graphic.</p>
+        <div class="metric-row"><span>Manufacturing</span><b>High impact</b></div><div class="metric-row"><span>Transport</span><b>Variable</b></div><div class="metric-row"><span>Waste</span><b>Long term</b></div>
+      </article>
+      <div class="media reveal"><img src="assets/environment-02-carbon-route-map.png" alt="A carbon route map showing garment journey across regions" /></div>
+    </div>
+  </section>
+
+  <section class="comparison section" data-nav="cost">
+    <div class="wrap">
+      <article class="long-copy narrow reveal">
+        <p class="kicker">Transparency Slider</p>
+        <h2>What you see versus what is hidden.</h2>
+        <p>Drag the slider. The interaction contrasts the polished consumer interface with a darker system view. It does not claim that one product image proves a full supply-chain reality. Instead, it dramatizes a research question: what would change if product pages made environmental and labour context as visible as price?</p>
+      </article>
+      <div class="compare-box reveal" id="compareBox">
+        <img src="assets/environment-03-transparency-slider.png" alt="Comparison of product page and hidden environmental cost" />
+        <div class="mask"></div><input type="range" id="compareRange" min="0" max="100" value="50" aria-label="Reveal comparison" />
+      </div>
+    </div>
+  </section>
+
+  <section class="divider" id="evidence" data-nav="evidence"><span>Chapter 05</span><h2>The Evidence Room</h2></section>
+
+  <section class="evidence section" data-nav="evidence">
+    <div class="wrap two">
+      <div class="media reveal"><img src="assets/evidence-01-investigator-desk.png" alt="A fictional investigator desk with documents and maps" /></div>
+      <article class="long-copy reveal">
+        <p class="kicker">Prototype Evidence</p>
+        <h2>Illustrations are not leaked documents.</h2>
+        <p>The desk scene is a fictional visual metaphor built for this academic prototype. The documents, worker notes, and investigation labels are not presented as real leaked records. Their purpose is to show how a digital investigation might organize questions around supply chain, labour, environment, and accountability.</p>
+        <p>This distinction protects the integrity of the project. The evidence used for argument comes from academic sources and cited research, while the images help create an immersive investigative mood.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="evidence-wall section" data-nav="evidence">
+    <img src="assets/evidence-02-digital-wall.png" class="bg" alt="A fictional digital evidence wall connecting fashion systems" />
+    <div class="scrim right"></div>
+    <article class="editorial right reveal">
+      <p class="kicker">Digital Evidence Wall</p>
+      <h2>Connected systems create connected impacts.</h2>
+      <p>The board gathers four systems into one readable map: algorithmic retail, influencer culture, supply-chain logistics, and environmental cost. It is a visual synthesis, not a factual leak file.</p>
+      <p>The value of the evidence wall is relational. It helps the audience see that ultra-fast fashion cannot be understood through one dashboard or one product page. The system works because many parts reinforce one another.</p>
+    </article>
+  </section>
+
+  <section class="divider" id="verdict" data-nav="verdict"><span>Chapter 06</span><h2>The Verdict</h2></section>
+
+  <section class="finale section" data-nav="verdict">
+    <img src="assets/finale-01-data-dissolve.png" class="bg" alt="Fashion dissolving into data and environmental imagery" />
+    <div class="scrim left"></div>
+    <article class="editorial reveal">
+      <p class="kicker">Final Verdict</p>
+      <h2>Thousands of garments. Millions of clicks. One algorithmic empire.</h2>
+      <p>This investigation shows how digital media can make hidden systems visible. The same interface that invites users to browse can also be redesigned to reveal context: production speed, shipping complexity, environmental uncertainty, and the limits of transparency.</p>
+      <p>Interactive storytelling matters because it gives the reader a role. By scrolling, clicking, comparing, and opening evidence, the audience does not only consume information. They participate in uncovering it.</p>
+      <button class="cta button" data-modal="refs">View references</button>
+    </article>
+  </section>
+
+  <footer class="footer">
+    <h2>References</h2>
+    <p>Sabio (2024); Jin & Li (2025); Tang (2025); Tjärnhage et al. (2023); Mörth et al. (2022). Full APA references are included in the project documents folder.</p>
+    <button class="cta button" data-modal="ethics">Design and ethics note</button>
+  </footer>
+
+  <dialog id="refs"><button class="close">×</button><h2>References</h2><p>Sabio, C. J. (2024). Cross-Border E-Commerce Revolution: Analyzing Shein’s supply chain advantage.</p><p>Jin, H., & Li, Y. (2025). Research on the innovation path of SHEIN’s supply chain business model empowered by digital technology.</p><p>Tang, W. (2025). Analysis of the construction logic of big data-driven digital business ecosystem and SHEIN model.</p><p>Tjärnhage, A., Söderström, U., Norberg, O., Andersson, M., & Mejtoft, T. (2023). The impact of scrollytelling on the reading experience of long-form journalism.</p><p>Mörth, E., Bruckner, S., & Smit, N. N. (2022). ScrollyViS: Interactive visual authoring of guided dynamic narratives for scientific scrollytelling.</p></dialog>
+  <dialog id="ethics"><button class="close">×</button><h2>Design and ethics note</h2><p>This project is an academic prototype. AI-generated images are used as illustrative assets. They should not be interpreted as leaked documents, real worker testimony, verified internal records, or direct evidence against any named company. Analytical claims are grounded in the listed academic sources.</p></dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
