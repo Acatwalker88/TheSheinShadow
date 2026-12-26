@@ -4,16 +4,18 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>The Shein Shadow | Interactive Media Presentation</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="preload" as="font" type="font/woff2" href="assets/chakra-petch-bold.woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css?v=prism" />
 </head>
 <body>
-  <div class="progress"><span></span></div>
+  <a class="skip-link" href="#start">Skip to the story</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
   <nav class="rail" aria-label="Story sections">
     <a href="#start">Start</a><a href="#code">Code</a><a href="#haul">Haul</a><a href="#route">Route</a><a href="#cost">Cost</a><a href="#evidence">Evidence</a><a href="#verdict">Verdict</a>
   </nav>
 
   <header id="start" class="hero section chapter" data-nav="start">
-    <img src="assets/hero-01-clothing-waterfall.png" class="bg" alt="A digital waterfall of clothing items and data streams" />
+    <img src="assets/hero-01-clothing-waterfall.png" class="bg" fetchpriority="high" alt="A digital waterfall of clothing items and data streams" width="1672" height="941" />
     <div class="scrim left"></div>
     <article class="editorial hero-copy reveal">
       <p class="kicker">Interactive Media Presentation</p>
@@ -44,7 +46,7 @@
   <section class="divider" id="code" data-nav="code"><span>Chapter 01</span><h2>The Code</h2></section>
 
   <section class="media-text section" data-nav="code">
-    <div class="media sticky"><img src="assets/algorithm-01-smartphone-ecosystem.png" alt="A smartphone surrounded by data signals and recommendation engine panels" /></div>
+    <div class="media sticky"><img src="assets/algorithm-01-smartphone-ecosystem.png" alt="A smartphone surrounded by data signals and recommendation engine panels" loading="lazy" decoding="async" width="1536" height="1024" /></div>
     <article class="long-copy reveal">
       <p class="kicker">Algorithmic Retail</p>
       <h2>Every click becomes a signal.</h2>
@@ -83,29 +85,72 @@
 
   <section class="divider" id="haul" data-nav="haul"><span>Chapter 02</span><h2>The Haul</h2></section>
 
-  <section class="media-text reverse section" data-nav="haul">
-    <div class="media sticky"><img src="assets/influencer-01-social-feed-wall.png" alt="A wall of short-form influencer fashion posts" /></div>
-    <article class="long-copy reveal">
-      <p class="kicker">Influencer Culture</p>
-      <h2>Desire becomes visible, measurable, and repeatable.</h2>
-      <p>Fast fashion is not driven by supply chains alone. It also depends on cultural circulation. Influencers translate products into lifestyle narratives: date night, gym street, airport outfit, back-to-school haul. These micro-stories make clothing feel less like inventory and more like identity.</p>
-      <p>In this project, the influencer wall is an illustrative prototype, not a record of real creators. It shows how promotion, engagement metrics, and recommendation feeds can compress the distance between seeing and buying. Tang (2025) describes Shein’s model as part of a big-data-driven digital business ecosystem, where consumer behaviour, platform visibility, and business operations reinforce one another.</p>
-      <p>The “haul” is therefore more than a shopping format. It is a storytelling engine: each post becomes a proof point that the product is current, affordable, and socially validated.</p>
-    </article>
+  <section class="haul-feature section" id="influencer-culture" data-nav="haul" aria-labelledby="haul-feature-title">
+    <div class="wrap haul-layout">
+      <header class="long-copy haul-intro reveal">
+        <p class="kicker">Influencer Culture</p>
+        <h2 id="haul-feature-title">Desire becomes <span class="ice-text">visible,</span> measurable, and repeatable.</h2>
+      </header>
+
+      <figure class="garment-frame plate reveal" data-garment>
+        <header class="garment-heading">
+          <div>
+            <p class="kicker">Garment study</p>
+            <h3>Prism Coat</h3>
+          </div>
+          <span class="orbit-label" data-orbit-label>360° view</span>
+        </header>
+        <div class="garment-stage">
+          <img class="garment-poster" src="assets/prism-figure.webp" width="720" height="820"
+               loading="lazy" decoding="async" alt="Front view of the Prism Coat, a faceted ice-blue garment on a silver runway mannequin">
+          <canvas class="garment-turntable" role="img" width="360" height="420"
+                  aria-label="Rotating rendered view of the Prism Coat" aria-hidden="true"></canvas>
+          <model-viewer aria-hidden="true" src="assets/prism-figure.glb" alt="Original 3D runway figure wearing the ice-blue Prism Coat"
+                        loading="eager" camera-controls disable-pan disable-zoom
+                        touch-action="pan-y" interaction-prompt="none" environment-image="neutral"
+                        camera-target="0m 1.08m 0m" camera-orbit="10deg 83deg 4.45m"
+                        min-camera-orbit="auto 72deg auto" max-camera-orbit="auto 97deg auto"
+                        field-of-view="34deg" shadow-intensity="0" exposure="1.12"></model-viewer>
+        </div>
+        <figcaption class="garment-caption">
+          <p>An original garment concept for the story.</p>
+          <p data-viewer-error hidden>Showing the rendered front view.</p>
+          <div class="garment-controls" data-garment-controls hidden>
+            <p class="garment-hint">Drag the figure or use the angle slider to turn it.</p>
+            <div class="angle-control">
+              <label for="garment-angle">View angle</label>
+              <input id="garment-angle" type="range" min="0" max="360" step="1" value="10">
+              <output for="garment-angle" data-garment-angle>10°</output>
+            </div>
+            <div class="garment-buttons">
+              <button type="button" data-garment-spin aria-pressed="false">Auto-rotate</button>
+              <button type="button" data-garment-front>Front view</button>
+            </div>
+          </div>
+        </figcaption>
+      </figure>
+
+      <article class="long-copy haul-copy reveal">
+        <p>Fast fashion is not driven by supply chains alone. It also depends on cultural circulation. Influencers translate products into lifestyle narratives: date night, gym street, airport outfit, back-to-school haul. These micro-stories make clothing feel less like inventory and more like identity.</p>
+        <p>In this project, the influencer wall is an illustrative prototype, not a record of real creators. It shows how promotion, engagement metrics, and recommendation feeds can compress the distance between seeing and buying. Tang (2025) describes Shein’s model as part of a big-data-driven digital business ecosystem, where consumer behaviour, platform visibility, and business operations reinforce one another.</p>
+        <p>The “haul” is therefore more than a shopping format. It is a storytelling engine: each post becomes a proof point that the product is current, affordable, and socially validated.</p>
+        <a class="cta" href="#influencer-feed">Explore the influencer feed</a>
+      </article>
+    </div>
   </section>
 
-  <section class="gallery-section section" data-nav="haul">
+  <section class="gallery-section section" id="influencer-feed" data-nav="haul">
     <div class="wrap">
       <article class="long-copy narrow reveal">
         <p class="kicker">Horizontal Gallery</p>
         <h2>The feed does not end by accident.</h2>
         <p>Swipe or use the controls to move across the gallery. The layout intentionally avoids hiding images off-screen without control. Each panel represents a different layer of the demand machine: social feed, creator analytics, recommendation interface.</p>
       </article>
-      <div class="gallery-controls"><button id="prevGallery">←</button><button id="nextGallery">→</button></div>
+      <div class="gallery-controls"><button id="prevGallery" type="button">Previous</button><button id="nextGallery" type="button">Next</button></div>
       <div class="haul-gallery" id="haulGallery">
-        <img src="assets/influencer-01-social-feed-wall.png" alt="Social feed wall" />
-        <img src="assets/influencer-02-creator-network.png" alt="Creator network dashboard" />
-        <img src="assets/influencer-03-infinite-haul.png" alt="Influencer intelligence dashboard" />
+        <img src="assets/influencer-01-social-feed-wall.png" alt="Social feed wall" loading="lazy" decoding="async" width="1536" height="1024" />
+        <img src="assets/influencer-02-creator-network.png" alt="Creator network dashboard" loading="lazy" decoding="async" width="1536" height="1024" />
+        <img src="assets/influencer-03-infinite-haul.png" alt="Influencer intelligence dashboard" loading="lazy" decoding="async" width="1536" height="1024" />
       </div>
     </div>
   </section>
@@ -124,7 +169,7 @@
         </div>
       </article>
       <div class="route-stage reveal">
-        <img src="assets/supply-01-global-network.png" alt="Global supply chain network" />
+        <img src="assets/supply-01-global-network.png" alt="Global supply chain network" loading="lazy" decoding="async" width="1536" height="1024" />
         <svg class="route-svg" viewBox="0 0 900 520" aria-hidden="true">
           <path class="route-path" d="M255,330 C360,230 440,380 535,285 C635,180 680,280 760,210" />
           <circle class="route-point p0 active" cx="255" cy="330" r="10"/><circle class="route-point p1" cx="430" cy="330" r="10"/><circle class="route-point p2" cx="570" cy="285" r="10"/><circle class="route-point p3" cx="760" cy="210" r="10"/>
@@ -135,7 +180,7 @@
   </section>
 
   <section class="deep section" data-nav="route">
-    <img src="assets/supply-04-execution-center.png" class="bg" alt="Supply chain execution center visual" />
+    <img src="assets/supply-04-execution-center.png" class="bg" alt="Supply chain execution center visual" loading="lazy" decoding="async" width="1536" height="1024" />
     <div class="scrim left"></div>
     <article class="editorial reveal">
       <p class="kicker">Execution Layer</p>
@@ -148,7 +193,7 @@
   <section class="divider" id="cost" data-nav="cost"><span>Chapter 04</span><h2>The Cost</h2></section>
 
   <section class="media-text section" data-nav="cost">
-    <div class="media sticky"><img src="assets/environment-01-fashion-landfill.png" alt="A documentary-style image of discarded clothing in a landfill" /></div>
+    <div class="media sticky"><img src="assets/environment-01-fashion-landfill.png" alt="A documentary-style image of discarded clothing in a landfill" loading="lazy" decoding="async" width="1536" height="1024" /></div>
     <article class="long-copy reveal">
       <p class="kicker">Environmental Afterlife</p>
       <h2>The product page does not show the afterlife.</h2>
@@ -167,7 +212,7 @@
         <p>In the final presentation, this distinction matters. Academic storytelling should make uncertainty visible rather than hide it inside a confident graphic.</p>
         <div class="metric-row"><span>Manufacturing</span><b>High impact</b></div><div class="metric-row"><span>Transport</span><b>Variable</b></div><div class="metric-row"><span>Waste</span><b>Long term</b></div>
       </article>
-      <div class="media reveal"><img src="assets/environment-02-carbon-route-map.png" alt="A carbon route map showing garment journey across regions" /></div>
+      <div class="media reveal"><img src="assets/environment-02-carbon-route-map.png" alt="A carbon route map showing garment journey across regions" loading="lazy" decoding="async" width="1536" height="1024" /></div>
     </div>
   </section>
 
@@ -179,7 +224,7 @@
         <p>Drag the slider. The interaction contrasts the polished consumer interface with a darker system view. It does not claim that one product image proves a full supply-chain reality. Instead, it dramatizes a research question: what would change if product pages made environmental and labour context as visible as price?</p>
       </article>
       <div class="compare-box reveal" id="compareBox">
-        <img src="assets/environment-03-transparency-slider.png" alt="Comparison of product page and hidden environmental cost" />
+        <img src="assets/environment-03-transparency-slider.png" alt="Comparison of product page and hidden environmental cost" loading="lazy" decoding="async" width="1536" height="1024" />
         <div class="mask"></div><input type="range" id="compareRange" min="0" max="100" value="50" aria-label="Reveal comparison" />
       </div>
     </div>
@@ -189,7 +234,7 @@
 
   <section class="evidence section" data-nav="evidence">
     <div class="wrap two">
-      <div class="media reveal"><img src="assets/evidence-01-investigator-desk.png" alt="A fictional investigator desk with documents and maps" /></div>
+      <div class="media reveal"><img src="assets/evidence-01-investigator-desk.png" alt="A fictional investigator desk with documents and maps" loading="lazy" decoding="async" width="1536" height="1024" /></div>
       <article class="long-copy reveal">
         <p class="kicker">Prototype Evidence</p>
         <h2>Illustrations are not leaked documents.</h2>
@@ -200,7 +245,7 @@
   </section>
 
   <section class="evidence-wall section" data-nav="evidence">
-    <img src="assets/evidence-02-digital-wall.png" class="bg" alt="A fictional digital evidence wall connecting fashion systems" />
+    <img src="assets/evidence-02-digital-wall.png" class="bg" alt="A fictional digital evidence wall connecting fashion systems" loading="lazy" decoding="async" width="1536" height="1024" />
     <div class="scrim right"></div>
     <article class="editorial right reveal">
       <p class="kicker">Digital Evidence Wall</p>
@@ -213,7 +258,7 @@
   <section class="divider" id="verdict" data-nav="verdict"><span>Chapter 06</span><h2>The Verdict</h2></section>
 
   <section class="finale section" data-nav="verdict">
-    <img src="assets/finale-01-data-dissolve.png" class="bg" alt="Fashion dissolving into data and environmental imagery" />
+    <img src="assets/finale-01-data-dissolve.png" class="bg" alt="Fashion dissolving into data and environmental imagery" loading="lazy" decoding="async" width="1536" height="1024" />
     <div class="scrim left"></div>
     <article class="editorial reveal">
       <p class="kicker">Final Verdict</p>
@@ -230,9 +275,9 @@
     <button class="cta button" data-modal="ethics">Design and ethics note</button>
   </footer>
 
-  <dialog id="refs"><button class="close">×</button><h2>References</h2><p>Sabio, C. J. (2024). Cross-Border E-Commerce Revolution: Analyzing Shein’s supply chain advantage.</p><p>Jin, H., & Li, Y. (2025). Research on the innovation path of SHEIN’s supply chain business model empowered by digital technology.</p><p>Tang, W. (2025). Analysis of the construction logic of big data-driven digital business ecosystem and SHEIN model.</p><p>Tjärnhage, A., Söderström, U., Norberg, O., Andersson, M., & Mejtoft, T. (2023). The impact of scrollytelling on the reading experience of long-form journalism.</p><p>Mörth, E., Bruckner, S., & Smit, N. N. (2022). ScrollyViS: Interactive visual authoring of guided dynamic narratives for scientific scrollytelling.</p></dialog>
-  <dialog id="ethics"><button class="close">×</button><h2>Design and ethics note</h2><p>This project is an academic prototype. AI-generated images are used as illustrative assets. They should not be interpreted as leaked documents, real worker testimony, verified internal records, or direct evidence against any named company. Analytical claims are grounded in the listed academic sources.</p></dialog>
+  <dialog id="refs" aria-labelledby="references-title"><button class="close" aria-label="Close references">×</button><h2 id="references-title">References</h2><p>Sabio, C. J. (2024). Cross-Border E-Commerce Revolution: Analyzing Shein’s supply chain advantage.</p><p>Jin, H., & Li, Y. (2025). Research on the innovation path of SHEIN’s supply chain business model empowered by digital technology.</p><p>Tang, W. (2025). Analysis of the construction logic of big data-driven digital business ecosystem and SHEIN model.</p><p>Tjärnhage, A., Söderström, U., Norberg, O., Andersson, M., & Mejtoft, T. (2023). The impact of scrollytelling on the reading experience of long-form journalism.</p><p>Mörth, E., Bruckner, S., & Smit, N. N. (2022). ScrollyViS: Interactive visual authoring of guided dynamic narratives for scientific scrollytelling.</p></dialog>
+  <dialog id="ethics" aria-labelledby="ethics-title"><button class="close" aria-label="Close design and ethics note">×</button><h2 id="ethics-title">Design and ethics note</h2><p>This project is an academic prototype. AI-generated images are used as illustrative assets. They should not be interpreted as leaked documents, real worker testimony, verified internal records, or direct evidence against any named company. Analytical claims are grounded in the listed academic sources.</p></dialog>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=prism"></script>
 </body>
 </html>
